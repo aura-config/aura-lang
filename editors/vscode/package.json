@@ -58,7 +58,7 @@
     }
   },
   "dependencies": {
-    "vscode-languageclient": "^10.1.0"
+    "vscode-languageclient": "^12.0.0"
   },
   "scripts": {
     "package": "vsce package"
